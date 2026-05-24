@@ -1,0 +1,8 @@
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="380"
+    android:propertyName="pathData"
+    android:valueFrom="M10,18 h4 v-6 h-4 z"
+    android:valueTo="M10,18 h4 v-18 h-4 z"
+    android:valueType="pathType"
+    android:repeatCount="infinite"
+    android:repeatMode="reverse"/>

@@ -1,0 +1,19 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Barra de fondo -->
+    <item>
+        <shape>
+            <size android:height="4dp"/>
+            <solid android:color="#CCCCCC"/>
+        </shape>
+    </item>
+
+    <!-- Barra de progreso -->
+    <item android:id="@android:id/progress">
+        <shape>
+            <size android:height="4dp"/>
+            <solid android:color="#7A00D4"/> <!-- tu color morado -->
+        </shape>
+    </item>
+
+</layer-list>
